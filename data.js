@@ -120,12 +120,23 @@ const PORTFOLIO = {
     {
       role:    "Power BI Developer",
       company: "Cognizant",
-      period:  "Oct, 2024 — Present",
+      period:  "Oct, 2024 — Apr, 2026",
       points: [
         "Architect and maintain scalable Power BI dashboards, transforming complex SQL datasets into actionable business insights.",
         "Develop complex DAX measures and optimize data models using Star Schema principles to ensure high-performance report delivery.",
         "Perform rigorous QA and data validation on all report releases, reconciling dashboard metrics against source systems to guarantee 100% data accuracy.",
         "Implement and audit Row-Level Security (RLS) to ensure data governance and secure access for cross-functional stakeholders."
+      ]
+    },
+     {
+      role:    "Automation Specialist & SME",
+      company: "Cognizant",
+      period:  "Apr, 2026 — Present",
+      points: [
+         "Built dynamic Excel macros (VBA) to automate report generation, eliminating manual formatting and cutting report turnaround time.",
+         "Designed and deployed multiple Power Automate workflows, ranging from simple task triggers to complex multi-step approval and data-sync processes, streamlining cross-functional operations.",
+         "Developed Linux shell scripts for automated filesystem monitoring, proactively alerting teams via email when storage thresholds are breached to prevent outages.",
+         "Authored and maintained a suite of automation scripts supporting operational reliability, reducing manual intervention across recurring administrative and monitoring tasks."
       ]
     }
   ],
