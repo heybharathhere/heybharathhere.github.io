@@ -1,7 +1,6 @@
 /* =====================================================================
    YOUR PORTFOLIO CONTENT — edit anything below and re-upload this file.
    This is the ONLY file you need to touch to change what your site says.
-   Rules of thumb:
      • Text goes inside the "quotes".
      • Items in a list are separated by commas.
      • To hide something, set it to "" (empty) or empty the [ ] list.
@@ -10,15 +9,17 @@
 const PORTFOLIO = {
 
   /* =============================================================
-     FEATURE SWITCHES  —  turn the extra toys ON (true) or OFF (false)
+     FEATURE SWITCHES  —  turn each extra ON (true) or OFF (false)
      ============================================================= */
   features: {
-    astronaut:          true,   // draggable peek-a-boo astronaut + moon
+    astronaut:          true,   // draggable peek-a-boo astronaut + moon (spacewalk physics)
     fallingStars:       true,   // astronaut occasionally drops tiny stars
     moonUnlocksChapter: true,   // tapping the moon opens the Secret Chapter
     astronautChallenge: true,   // tapping the astronaut challenges you to Tic-Tac-Toe
     game:               true,   // Tic-Tac-Toe
     fortuneCookie:      true,   // Digital Fortune Cookie
+    chatbot:            true,   // Lyric, the anime space-guide chat mascot
+    log:                true,   // Captain's Log (your posts / photos / videos)
     moodSwitcher:       true,   // color-theme switcher (bottom-left)
     secretChapter:      true,   // the hidden "Secret Chapter of Me" section
     secretMessageBox:   true,   // the message box inside the Secret Chapter
@@ -28,19 +29,18 @@ const PORTFOLIO = {
 
   /* ---------- BASICS ---------- */
   name: "Bharath Kumar",
-  initials: "B",                       // shown if you don't set a logo below
-  logo: "Logo_website.png",                             // put your logo file name here, e.g. "logo.png"
-                                        // (upload the image to your repo first). Leave "" to use initials.
+  initials: "B",
+  logo: "Logo_website.png",                             // e.g. "logo.png" (upload the image to your repo first). "" = use initials.
   role: "Data Engineer · Analytics · Visualization",
-  availability: "Available for new opportunities",  // set "" to hide the little badge
+  availability: "Available for new opportunities",
   tagline: "I build and validate the data pipelines behind reliable banking systems — turning messy, high-volume data into something teams can actually trust.",
-  resumeUrl: "https://drive.google.com/file/d/1kCu6m3cLK9sZpqIiKpWQ09zWlA-aib-C/view?usp=drive_link",                        // paste a link to your resume PDF, or leave "" to hide the button
+  resumeUrl: "https://drive.google.com/file/d/1kCu6m3cLK9sZpqIiKpWQ09zWlA-aib-C/view?usp=drive_link",
 
   /* ---------- SOCIAL LINKS (leave any "" to hide it) ---------- */
   social: {
     github:   "https://github.com/heybharathhere",
-    linkedin: "https://www.linkedin.com/in/ibobbychan/",                       // e.g. "https://linkedin.com/in/yourname"
-    email:    "itsmebobbychan@gmail.com"         // your email address
+    linkedin: "https://www.linkedin.com/in/ibobbychan/",
+    email:    "itsmebobbychan@gmail.com"
   },
 
   /* ---------- ABOUT ---------- */
@@ -141,6 +141,26 @@ const PORTFOLIO = {
     }
   ],
 
+  /* ---------- CAPTAIN'S LOG (your posts / photos / videos) ----------
+     Add an entry by copying one { ... } block into posts and editing it.
+     Each entry can have: date, title, body, and optionally an image or a video.
+       image: "photo.jpg"                      (upload the image to your repo)
+       video: "https://youtu.be/VIDEO_ID"      (a YouTube link)  OR  "clip.mp4"  (a video file in your repo)  */
+  log: {
+    eyebrow: "Transmissions",
+    heading: "Captain's Log",
+    intro:   "Notes, photos, and videos from the journey. More coming soon.",
+    posts: [
+      {
+        date:  "Coming soon",
+        title: "This space is ready for lift-off 🚀",
+        body:  "This is where I'll post updates, photos, and videos. To add a new entry, open data.js and add an object to the log.posts list — each can have a date, title, body, an image, or a video (a YouTube link or an .mp4)."
+      }
+      // ,{ date: "2026", title: "My first photo post", body: "A quick update!", image: "photo.jpg" }
+      // ,{ date: "2026", title: "A video update", body: "Check this out.", video: "https://youtu.be/VIDEO_ID" }
+    ]
+  },
+
   /* ---------- SECRET CHAPTER OF ME (hidden until a visitor scrolls all the way, or taps the moon) ---------- */
   secretChapter: {
     intro: "Beyond the pipelines and pass-rates, here's what actually makes me tick.",
@@ -152,10 +172,8 @@ const PORTFOLIO = {
       { emoji: "☕", title: "Coffee",         note: "Not a coffee addict, but I'm always down to grab one if it means a good conversation." },
       { emoji: "✈️", title: "Travel",         note: "Collecting places, food, and stories." }
     ],
-    // Secret Message Box
     messagePrompt:  "Leave a secret, a note, or just say hi — no name needed.",
     messageConfirm: "Your secret is safe among the stars. ✨",
-    // Starter messages shown on the rotating "Secret Wall" (visitor submissions get added on their own device)
     wallSeeds: [
         "Someone was here at 3am and left a smile. 🌙",
         "You're doing better than you think.",
@@ -180,7 +198,7 @@ const PORTFOLIO = {
     ]
   },
 
-  /* ---------- TIC-TAC-TOE MESSAGES (playful — make them your own) ---------- */
+  /* ---------- TIC-TAC-TOE MESSAGES ---------- */
   game: {
     winPhrases: [
       "Okay, you actually beat me. Respect. 🎉",
@@ -212,7 +230,23 @@ const PORTFOLIO = {
     ]
   },
 
-  /* ---------- DIGITAL FORTUNE COOKIE (shown on each visit) ---------- */
+  /* ---------- LYRIC — your anime space-guide chatbot ----------
+     resume: a short, modest summary (in "quotes") Lyric uses to answer "who built this?".
+     spaceFacts: fun facts Lyric shares. greeting: her first line when the chat opens. */
+  chatbot: {
+    name: "Lyric",
+    greeting: "Welcome aboard, Commander! 🚀 I'm Lyric, your guide. Want a tour of the site, a game, or a space fact?",
+    resume: "This site was built by Bharath — a data & analytics engineer who validates banking data pipelines and loves turning messy data into something teams can trust. He blends solid engineering with a playful, hands-on approach to design.",
+    spaceFacts: [
+      "Footprints on the Moon can last millions of years — there's no wind to erase them. 🌙",
+      "A day on Venus is longer than its year. ⏳",
+      "Neutron stars are so dense a teaspoon would weigh billions of tonnes. ✨",
+      "There are more stars in the universe than grains of sand on Earth. 🌌",
+      "Space is completely silent — sound needs a medium to travel. 🤫"
+    ]
+  },
+
+/* ---------- DIGITAL FORTUNE COOKIE (shown on each visit) ---------- */
   fortunes: [
     "Your next deploy passes on the first try. 🍀",
     "The bug you fear is smaller than you think.",
