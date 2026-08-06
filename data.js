@@ -12,19 +12,19 @@ const PORTFOLIO = {
      FEATURE SWITCHES  —  turn each extra ON (true) or OFF (false)
      ============================================================= */
   features: {
-    astronaut:          true,   // draggable peek-a-boo astronaut + moon (spacewalk physics)
-    fallingStars:       true,   // astronaut occasionally drops tiny stars
-    moonUnlocksChapter: true,   // tapping the moon opens the Secret Chapter
-    astronautChallenge: true,   // tapping the astronaut challenges you to Tic-Tac-Toe
+    astronaut:          false,   // draggable peek-a-boo astronaut + moon (spacewalk physics)
+    fallingStars:       false,   // astronaut occasionally drops tiny stars
+    moonUnlocksChapter: false,   // tapping the moon opens the Secret Chapter
+    astronautChallenge: false,   // tapping the astronaut challenges you to Tic-Tac-Toe
     game:               true,   // Tic-Tac-Toe
     fortuneCookie:      true,   // Digital Fortune Cookie
     chatbot:            true,   // Lyric, the anime space-guide chat mascot
-    log:                true,   // Captain's Log (your posts / photos / videos)
+    log:                false,   // Captain's Log (your posts / photos / videos)
     moodSwitcher:       true,   // color-theme switcher (bottom-left)
     secretChapter:      true,   // the hidden "Secret Chapter of Me" section
     secretMessageBox:   true,   // the message box inside the Secret Chapter
     sectionArrows:      true,   // animated down-arrow between every section
-    dayNight:           false   // moon becomes a sun during daytime (6am–6pm)
+    dayNight:           true   // moon becomes a sun during daytime (6am–6pm)
   },
 
   /* ---------- BASICS ---------- */
