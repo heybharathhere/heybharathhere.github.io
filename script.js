@@ -75,7 +75,7 @@ function buildSkills(){
   const el=document.getElementById('skills');
   if(!(D.skills&&D.skills.length)){ el.remove(); return; }
   const groups=D.skills.map(g=>`<div class="skill-group reveal"><h3>${esc(g.group)}</h3><div class="chips">${(g.items||[]).map(i=>`<span class="chip">${esc(i)}</span>`).join('')}</div></div>`).join('');
-  el.innerHTML=`<div class="wrap">${header('Skills','What I work with','A toolkit built around clean data and dependable checks.')}<div class="skills-grid">${groups}</div></div>`;
+  el.innerHTML=`<div class="wrap">${header('Skills','What I work with','A toolkit built around resilient Hadoop infrastructure and dependable automation.')}<div class="skills-grid">${groups}</div></div>`;
 }
 function buildPipeline(){
   const el=document.getElementById('pipeline'); const p=D.pipeline;
@@ -87,7 +87,7 @@ function runPipeline(){
   const p=D.pipeline;
   const stages=p.stages.map((s,i)=>{ const conn=i<p.stages.length-1?`<div class="pconn"><span class="pdot" style="animation-delay:${(i*0.3).toFixed(1)}s"></span><span class="pdot" style="animation-delay:${(i*0.3+0.8).toFixed(1)}s"></span></div>`:''; return `<div class="pstage ${s.highlight?'hl':''}"><div class="pstage-icon">${icon(s.icon,26)}</div><div class="pstage-label">${esc(s.label)}</div><div class="pstage-sub">${esc(s.sub)}</div></div>${conn}`; }).join('');
   const metrics=p.metrics.map(m=>`<div class="pmetric"><div class="pmetric-label">${esc(m.label)}</div><div class="pmetric-value ${m.accent?'accent':''}" data-target="${m.value}" data-format="${m.format}">0</div></div>`).join('');
-  document.getElementById('pipelineShell').innerHTML=`<div class="pipeline-viz"><div class="pv-head"><span class="pv-title">Banking data pipeline</span><span class="pv-badge"><span class="pv-live"></span>Live</span></div><div class="pipeline-flow">${stages}</div><div class="pmetrics">${metrics}</div><div class="pv-foot">${icon('clock',14)} Last run 2 min ago · next in 58 min</div></div>`;
+  document.getElementById('pipelineShell').innerHTML=`<div class="pipeline-viz"><div class="pv-head"><span class="pv-title">Banking data pipeline</span><span class="pv-badge"><span class="pv-live"></span>Live</span></div><div class="pipeline-flow">${stages}</div><div class="pmetrics">${metrics}</div><div class="pv-foot">${icon('clock',14)} Last run 8 min ago · next in 52 min</div></div>`;
   document.querySelectorAll('.pmetric-value').forEach(countUp);
 }
 function countUp(el){ const target=parseFloat(el.getAttribute('data-target')); const f=el.getAttribute('data-format'); const dur=1400; let start=null; function step(ts){ if(!start)start=ts; const prog=Math.min((ts-start)/dur,1); const eased=1-Math.pow(1-prog,3); el.textContent=fmt(target*eased,f); if(prog<1) requestAnimationFrame(step); else el.textContent=fmt(target,f); } requestAnimationFrame(step); }
