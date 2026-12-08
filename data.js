@@ -35,7 +35,7 @@ const PORTFOLIO = {
   availability: "Available for new opportunities",
   /*tagline: "I build and validate the data pipelines behind reliable banking systems — turning messy, high-volume data into something teams can actually trust.",*/
   tagline: "I administer and automate petabyte-scale Cloudera Hadoop infrastructure across hybrid AWS and on-premises environments — keeping large-scale data clusters secure, resilient, and running at peak availability.",
-  resumeUrl: "https://drive.google.com/file/d/1kCu6m3cLK9sZpqIiKpWQ09zWlA-aib-C/view?usp=drive_link",
+  resumeUrl: "https://drive.google.com/file/d/1F1JGXuYCDtUEk45c7Ik5vty5xm0RV11N/view?usp=drive_link",
 
   /* ---------- SOCIAL LINKS (leave any "" to hide it) ---------- */
   social: {
