@@ -58,11 +58,32 @@ const PORTFOLIO = {
 
   /* ---------- SKILLS ---------- */
   skills: [
-    { group: "Data & Databases",      items: ["SQL", "PL/SQL", "Data Warehousing", "ETL", "Reconciliation"] },
+    /*{ group: "Data & Databases",      items: ["SQL", "PL/SQL", "Data Warehousing", "ETL", "Reconciliation"] },
     { group: "Testing & Validation",  items: ["Data Quality", "Completeness Checks", "Integrity Testing", "Transformation Testing", "Defect Tracking"] },
     { group: "Languages & Tools",     items: ["Python", "Pandas", "Excel (advanced)", "Git", "JIRA"] },
     { group: "Visualization",         items: ["Power BI", "Dashboards", "Reporting"] },
-     { group: "AI & Automation",      items: ["Certified Prompt & Context Engineering", "Power Automate", "Excel VBA/Macros/Scripts"]}
+     { group: "AI & Automation",      items: ["Certified Prompt & Context Engineering", "Power Automate", "Excel VBA/Macros/Scripts"]}*/
+
+     {
+      group: "Big Data & Hadoop Ecosystem",
+      items: ["Cloudera (CDP / CFM)", "Cloudera Manager", "HDFS", "YARN", "HBase", "Apache NiFi", "Apache Kafka", "ZooKeeper"]
+    },
+    {
+      group: "Security & Cluster Operations",
+      items: ["Kerberos", "Apache Ranger", "Apache Knox", "SSL/TLS Certificates", "CM/CDP Upgrades", "Vulnerability Patching", "Incident Triage"]
+    },
+    {
+      group: "Cloud & Infrastructure",
+      items: ["AWS (Certified Cloud Practitioner)", "Hybrid Cloud Ops (AWS & On-Prem)", "Linux Administration", "Storage & Capacity Monitoring"]
+    },
+    {
+      group: "Automation & Scripting",
+      items: ["Linux Shell Scripting", "Power Automate", "Excel VBA / Office Scripts", "Python (Basics)", "Certified Prompt & Context Engineering"]
+    },
+    {
+      group: "Data, Databases & BI (Working Knowledge)",
+      items: ["SQL", "Power BI (DAX & Data Modeling)", "ETL Concepts"]
+    }
   ],
 
   /* ---------- PROJECTS / CASE STUDIES ---------- */
@@ -85,6 +106,46 @@ const PORTFOLIO = {
       approach:"Standardised the reconciliation checks and produced consistent, readable reports that anyone on the team could run and interpret.",
       result:  "Faster reconciliation cycles and a repeatable process that survives handovers.",
       tech:    ["SQL", "Excel", "Automation"],
+      link:    ""
+    },
+   {
+      title:   "Automated HBase Storage & Filesystem KPI Monitoring",
+      tag:     "Big Data Automation",
+      summary: "CLI-driven storage telemetry and email KPI reporting across 24 hybrid Cloudera clusters.",
+      problem: "Tracking HBase table storage growth and HDFS/OS filesystem thresholds across 11 AWS and 13 On-Premises clusters (300+ servers) required repetitive manual CLI checks, risking delayed response to disk saturation.",
+      approach:"Engineered Bash, awk, and sed automation scripts to collect HBase storage metrics and filesystem utilization directly from cluster nodes, parsing the output into structured email KPI digests.",
+      result:  "Eliminated repetitive manual health checks and gave operations engineers proactive visibility into storage trends before threshold breaches impacted production SLAs.",
+      tech:    ["Linux Shell (Bash/awk/sed)", "HBase", "HDFS", "Cloudera CDP"],
+      link:    ""
+    },
+    {
+      title:   "Zero-Downtime Security & Certificate Lifecycle Automation",
+      tag:     "Cluster Governance",
+      summary: "Standardized SSL/TLS renewals, Kerberos regeneration, and password rotation across 541 TB production clusters.",
+      problem: "Managing expiring SSL certificates, Kerberos keytabs, and service credentials across 24 clusters risked sudden authentication failures and production outages if a single renewal window was missed.",
+      approach:"Established a repeatable renewal and validation runbook covering SSL/TLS certificates, Kerberos principal regeneration, Apache Ranger/Knox policy verification, and rolling service restarts.",
+      result:  "Maintained uninterrupted authentication and compliance across two 541 TB production AWS clusters and 13 on-premises environments without certificate-related outages.",
+      tech:    ["Kerberos", "Apache Ranger", "Apache Knox", "SSL/TLS", "Cloudera Manager"],
+      link:    ""
+    },
+    {
+      title:   "Operational Reporting & Alerting Workflow Suite",
+      tag:     "Process Automation",
+      summary: "End-to-end shift handover, incident alerting, and SLA reporting automation.",
+      problem: "Compiling daily cluster health and incident reports manually took 20–40 minutes per cycle and relied on manual monitoring for critical alerts.",
+      approach:"Built dynamic Excel VBA macros to auto-format operational metrics and deployed 24/7 Microsoft Power Automate workflows to trigger instant alerts and standardize shift handovers.",
+      result:  "Cut recurring report generation time from 20–40 minutes down to ~3 minutes and accelerated initial triage on production incidents.",
+      tech:    ["Power Automate", "Excel VBA", "Office Scripts", "Linux CLI"],
+      link:    ""
+    },
+    {
+      title:   "Hybrid Cloudera CDP Upgrade & Vulnerability Remediation",
+      tag:     "Infrastructure Engineering",
+      summary: "Cluster patching, vulnerability mitigation, and HBase storage optimization at petabyte scale.",
+      problem: "Enterprise security audits and growing HBase/ETL workloads required timely OS/component patching, CM/CDP upgrades, and storage reclamation without disrupting ongoing Apache NiFi and Kafka ingestion.",
+      approach:"Coordinated rolling patch cycles, vulnerability mitigations, scheduled HBase major compactions, and controlled data purges while maintaining Kafka broker and NiFi backpressure stability.",
+      result:  "Resolved security vulnerabilities on schedule and reclaimed significant storage capacity while preserving continuous ETL ingestion SLAs.",
+      tech:    ["Cloudera Manager", "CDP", "Apache NiFi", "Kafka", "HBase"],
       link:    ""
     }
   ],
@@ -110,14 +171,14 @@ const PORTFOLIO = {
     {
       role:    "Hadoop Administrator",
       company: "Cognizant",
-      period:  "Aug, 2022 — Oct, 2024",
+      period:  "Aug, 2022 — Apr, 2026",
       points: [
         "Validate banking data pipelines across completeness, integrity, transformation, and reconciliation.",
         "Design and run data-quality checks that catch discrepancies before they reach reporting.",
         "Track and drive resolution of data defects with engineering teams."
       ]
     },
-    {
+    /*{
       role:    "Power BI Developer",
       company: "Cognizant",
       period:  "Oct, 2024 — Apr, 2026",
@@ -127,7 +188,7 @@ const PORTFOLIO = {
         "Perform rigorous QA and data validation on all report releases, reconciling dashboard metrics against source systems to guarantee 100% data accuracy.",
         "Implement and audit Row-Level Security (RLS) to ensure data governance and secure access for cross-functional stakeholders."
       ]
-    },
+    },*/
      {
       role:    "Automation Specialist & SME",
       company: "Cognizant",
