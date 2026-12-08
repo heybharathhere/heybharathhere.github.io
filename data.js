@@ -33,22 +33,27 @@ const PORTFOLIO = {
   logo: "Logo_website.png",                             // e.g. "logo.png" (upload the image to your repo first). "" = use initials.
   role: "Data Engineer · Analytics · Visualization",
   availability: "Available for new opportunities",
-  tagline: "I build and validate the data pipelines behind reliable banking systems — turning messy, high-volume data into something teams can actually trust.",
+  /*tagline: "I build and validate the data pipelines behind reliable banking systems — turning messy, high-volume data into something teams can actually trust.",*/
+  tagline: "I administer and automate petabyte-scale Cloudera Hadoop infrastructure across hybrid AWS and on-premises environments — keeping large-scale data clusters secure, resilient, and running at peak availability.",
   resumeUrl: "https://drive.google.com/file/d/1kCu6m3cLK9sZpqIiKpWQ09zWlA-aib-C/view?usp=drive_link",
 
   /* ---------- SOCIAL LINKS (leave any "" to hide it) ---------- */
   social: {
     github:   "https://github.com/heybharathhere",
-    linkedin: "https://www.linkedin.com/in/ibobbychan/",
-    email:    "itsmebobbychan@gmail.com"
+    linkedin: "https://www.linkedin.com/in/bharathkumr",
+    email:    "bharathkmr.work@gmail.com"
   },
 
   /* ---------- ABOUT ---------- */
   about: {
-    paragraphs: [
+   paragraphs: [
+      "I'm a Big Data Infrastructure and Automation specialist focused on the backbone of enterprise data platforms: keeping large-scale Cloudera Hadoop clusters healthy, secure, and dependable. Day to day, I manage 24 hybrid clusters across AWS and on-premises environments (300+ servers and 1+ PB of production HDFS storage) — handling everything from CM/CDP upgrades, SSL/Kerberos security lifecycles, and vulnerability remediation to HBase maintenance and incident triage.",
+      "My favourite kind of work is turning repetitive manual operations into reliable automation. Whether it's building Bash/awk/sed scripts for automated HBase storage KPI emails, designing Power Automate alert workflows, or cutting 30-minute reporting cycles down to 3 minutes with VBA macros, I care about resilient infrastructure and clean operational workflows."
+    ],
+    /*paragraphs: [
       "I'm a data professional focused on the unglamorous but critical layer of analytics: making sure the numbers are right. Day to day, I design and run validation across banking data pipelines — completeness, integrity, transformation logic, and reconciliation.",
       "My favourite kind of work is catching the discrepancy nobody else spotted before it reaches a report. I care about clean data, clear checks, and results people can defend in a room."
-    ],
+    ],*/
     highlights: [
       { value: "100M+", label: "Records validated daily" },
       { value: "100%", label: "Pipeline pass rate" },
@@ -350,7 +355,7 @@ const PORTFOLIO = {
   contact: {
     heading: "Let's talk",
     text:    "Open to roles and collaborations in data engineering, analytics, and data quality. The fastest way to reach me is email.",
-    email:   "itsmebobbychan@gmail.com"
+    email:   "bharathkmr.work@gmail.com"
   }
 
 };
